@@ -1,0 +1,37 @@
+:root{
+  --brand: #0e5ba3;      /* primary blue */
+  --brand-dark: #0B3F75; /* navbar */
+  --accent: #00A651;
+  --text: #1f2937;
+  --muted: #6b7280;
+}
+
+/* ----- NAVBAR ----- */
+.brandbar{ background: var(--brand-dark) !important; box-shadow: 0 2px 4px rgba(0,0,0,.08); }
+.brandbar .nav-wrapper{ height:64px; display:flex; align-items:center; }
+.brandbar .brand-logo{ position:static; line-height:1; }
+.brandbar .brand-logo img{ height:32px; max-height:32px; width:auto; display:block; }
+.brandbar a{ color:#fff !important; } /* keep nav links white */
+nav .nav-wrapper ul li.active > a{ background: rgba(255,255,255,.14) !important; }
+nav .nav-wrapper ul li > a:hover{ background: rgba(255,255,255,.10); }
+@media (max-width:600px){
+  .brandbar .nav-wrapper{ height:56px; }
+  .brandbar .brand-logo img{ height:26px; max-height:26px; }
+}
+
+/* ----- LINKS (outside navbar) ----- */
+body a:not(nav a), .blue-text{ color: var(--brand) !important; }
+
+/* ----- BUTTONS ----- */
+.btn.brand{ background: var(--brand) !important; }
+.btn.brand:hover{ filter: brightness(.95); }
+.btn:not(.btn-flat){ background: var(--brand) !important; }  /* tint all raised buttons */
+
+/* ----- CHIPS / STATUS ----- */
+.chip.st-inprog{ background:#42a5f5; color:#fff; }
+.chip.st-planned{ background:#9e9e9e; color:#fff; }
+.chip.st-blocked{ background:#ffb300; color:#000; }
+.chip.st-done{ background:#66bb6a; color:#fff; }
+.chip.prio-HIGH{ background:#ef5350; color:#fff; }
+.chip.prio-MEDIUM{ background:#90caf9; color:#000; }
+.chip.prio-LOW{ background:#bdbdbd; color:#000; }
